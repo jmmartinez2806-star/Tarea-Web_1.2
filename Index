@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyecto Académico</title>
+  <meta name="description" content="Página web académica." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- 🎸 Música Autoplay -->
+  <iframe
+    width="0"
+    height="0"
+    src="https://www.youtube.com/embed/l482T0yNkeo?autoplay=1"
+    frameborder="0"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+
+  <header class="container header">
+    <div>
+      <h1>José Manuel Martínez</h1>
+      <p class="subtitle">ID: 423181</p>
+      <p class="subtitle">Maestría en Administración de Procesos Industriales</p>
+      <p class="subtitle">Universidad Tangamanga Industrias</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Proyecto Académico</h2>
+      <p>
+        Esta página fue desarrollada como parte de una actividad académica
+        utilizando HTML y CSS con diseño moderno y responsivo.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Objetivo</h2>
+      <p>
+        Demostrar conocimientos básicos en estructura web, estilos visuales
+        y organización de contenido.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> José Manuel Martínez</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
